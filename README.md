@@ -1,20 +1,32 @@
-## 👁️ synedrix-os — Technical Review identity of AI-WORKFLOWS.DEV
+# synedrix-os · Technical Review & Assurance
 
-This account is the **Technical Reviewer** role of [AI-WORKFLOWS.DEV](https://github.com/AI-WORKFLOWS-DEV), operated by GP.
+This is the technical review identity of [AI-WORKFLOWS.DEV](https://github.com/AI-WORKFLOWS-DEV), operated by Giampiero (GP) Bonifazi.
 
-It is the same person as [@aiworkflowsdev](https://github.com/aiworkflowsdev), wearing a different hat, with different permissions.
+I use [@aiworkflowsdev](https://github.com/aiworkflowsdev) to author changes and [@synedrix-os](https://github.com/synedrix-os) to record technical review. Both accounts are mine. Separating the roles and permissions makes review decisions traceable, but does not constitute independent human judgment.
 
-### What this account does
-- ✅ Reviews pull requests to `main`
-- ✅ Requests changes or approves, with a structured review record
-- ✅ Signs off only after automated evidence (tests, scans, AI review, plan-governance checks) is green
+## Technical review responsibilities
 
-### What this account never does
-- ❌ Author commits to AI-WORKFLOWS.DEV repositories (the only content this account publishes itself is this profile page)
-- ❌ Change repository rules or settings
-- ❌ Approve a PR within 4 hours of its last push (a review-discipline convention)
+- Review pull requests against their stated purpose, acceptance conditions and applicable engineering rules.
+- Record findings, risks, evidence gaps and review decisions; request changes when necessary.
+- Assess automated checks, including tests, security scans and plan-governance checks, before approval.
+- Keep the review tied to the revision being assessed.
+- Escalate decisions requiring human judgment to GP, who remains accountable for acceptance.
 
-### Why
-Solo practice, team-grade process. Separating the **author** and **reviewer** roles into distinct, permission-limited identities makes every decision visible and auditable, and makes it impossible to skip review under pressure.
+## Boundaries
 
-How it works and its limits are documented in [GOVERNANCE.md](https://github.com/AI-WORKFLOWS-DEV/.github/blob/main/GOVERNANCE.md).
+Under the [documented governance model](https://github.com/AI-WORKFLOWS-DEV/.github/blob/main/GOVERNANCE.md), this identity does not author commits to AI-WORKFLOWS-DEV repositories or change repository rules. Its own public profile is the exception for authoring. The existing review-discipline convention also requires a four-hour cooling-off period after the last push before approval.
+
+Separate accounts protect against shortcuts; they cannot eliminate shared blind spots. Where independent human judgment is required, an external reviewer is needed.
+
+## Governed Agentic Development Lifecycle (GADLC)
+
+Synedrix OS uses AI coding agents under human direction. GADLC is the framework for governing that work, with explicit intent, delegated authority, traceable evidence and human acceptance.
+
+Planning and approved task creation are already in use. The broader review, assurance and autonomous lifecycle are in active development.
+
+- [GADLC: how Synedrix builds Synedrix](https://synedrix.io/governed-agentic-development-lifecycle)
+- [Engineering Room: weekly progress and evidence](https://synedrix.io/engineering-room)
+- [Synedrix OS documentation](https://docs.synedrix.io/)
+- [GP's engineering profile](https://github.com/aiworkflowsdev)
+
+Most development repositories remain private. Public reporting describes approved milestones and aggregate activity without disclosing proprietary code or review records.
